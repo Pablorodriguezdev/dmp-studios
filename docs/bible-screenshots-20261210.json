@@ -1,0 +1,98 @@
+[
+  {
+    "asset": "bible-20261210-home.webp",
+    "source": "Biblia catolica/artwork/mejoras-lectura-planes-20261210/10-inicio-carrusel.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 183050
+  },
+  {
+    "asset": "bible-20261210-reader.webp",
+    "source": "Biblia catolica/artwork/mejoras-lectura-planes-20261210/03-lectura-tranquila.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 224138
+  },
+  {
+    "asset": "bible-20261210-audio.webp",
+    "source": "Biblia catolica/artwork/mejoras-lectura-planes-20261210/07-audio-sencillo.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 103814
+  },
+  {
+    "asset": "bible-20261210-plans.webp",
+    "source": "Biblia catolica/artwork/mejoras-lectura-planes-20261210/01-planes.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 114394
+  },
+  {
+    "asset": "bible-20261210-creator.webp",
+    "source": "Biblia catolica/artwork/splash-premium-20261210/creador-botones.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 174348
+  },
+  {
+    "asset": "bible-20261210-reading-options.webp",
+    "source": "Biblia catolica/artwork/mejoras-lectura-planes-20261210/04-opciones-lectura.png",
+    "captureDate": "2026-12-10",
+    "width": 1080,
+    "height": 2280,
+    "bytes": 90290
+  },
+  {
+    "asset": "luz-20261209-home.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-feedback-final360/05-inicio.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 142130
+  },
+  {
+    "asset": "luz-20261209-study.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-feedback-final360/02-estudio.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 81832
+  },
+  {
+    "asset": "luz-20261209-reader.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-cinema360/03-lectura-reading.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 119030
+  },
+  {
+    "asset": "luz-20261209-audio.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-cinema360/04-audio.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 75898
+  },
+  {
+    "asset": "luz-20261209-children.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-cinema360/01-infantil.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 307152
+  },
+  {
+    "asset": "luz-20261209-plans.webp",
+    "source": "Biblia evangelica protestante/.qa/touch-audit-feedback360/17-planes.png",
+    "captureDate": "2026-12-09",
+    "width": 1080,
+    "height": 2220,
+    "bytes": 114748
+  }
+]
