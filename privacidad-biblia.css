@@ -1,0 +1,24 @@
+/* Catholic app policy: keep the studio typography and blue accent at readable sizes. */
+.privacy-bible .legal-intro p:not(.eyebrow),
+.privacy-bible .legal-body p,
+.privacy-bible .legal-body ul {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #4b596a;
+}
+.privacy-bible .legal-meta,
+.privacy-bible .legal-toc a,
+.privacy-bible .legal-links {
+  font-size: .875rem;
+  line-height: 1.6;
+}
+.privacy-bible .legal-body strong {
+  color: #14202e;
+}
+.privacy-bible .legal-callout {
+  background: #eff6ff;
+  border-left-color: #006bff;
+  color: #243b58;
+  font-size: 1rem;
+  line-height: 1.75;
+}
